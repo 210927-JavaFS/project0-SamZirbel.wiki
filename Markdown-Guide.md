@@ -1,3 +1,5 @@
+# Welcome
+
 Welcome to the project0-SamZirbel wiki!
 
 # Markdown Guide Page
@@ -62,3 +64,18 @@ Typed To See The Indent
 
 1) A 1) Causes A Number
 2. A 2. Causes A Number
+
+## Inner Page Links
+
+Every Heading Is Provided A Unique ID When Starting With #\<Space\>\<Name\>
+
+To Achieve An Inner Page Link Use A Normal Link Notation Where Instead Of A URL Use The Name Of The Heading With The Following Rules
+* Start The Name With The Crunch #
+* No Space Between The First Letter And The Crunch
+* Heading Names Must Be All Lowercase Characters
+* All Punctuation Is Removed (Minus Space And -)
+* Spaces Are Replaced With Dashes -
+
+The Format Is \[\<Link Text\>\](#\<DashSeparatedPunctuaionlessWords\>)
+
+Example [Page Top](#welcome)
